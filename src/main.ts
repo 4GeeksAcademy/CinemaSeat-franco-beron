@@ -1,3 +1,5 @@
+import "./cinema";
+
 if (typeof document !== "undefined") {
   import("./style.css").then(() => {
     const app = document.querySelector<HTMLParagraphElement>("#app");
